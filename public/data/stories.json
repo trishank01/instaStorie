@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "username": "travel_pro",
+    "imageUrl": "https://images.unsplash.com/photo-1551632436-cbf8dd35adfa?q=80&w=1000&auto=format&fit=crop",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1551632436-cbf8dd35adfa?q=80&w=150&auto=format&fit=crop"
+  },
+  {
+    "id": 2,
+    "username": "foodie_vibes",
+    "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1000&auto=format&fit=crop",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=150&auto=format&fit=crop"
+  },
+  {
+    "id": 3,
+    "username": "city_lights",
+    "imageUrl": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?q=80&w=1000&auto=format&fit=crop",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?q=80&w=150&auto=format&fit=crop"
+  },
+  {
+    "id": 4,
+    "username": "nature_lover",
+    "imageUrl": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=1000&auto=format&fit=crop",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=150&auto=format&fit=crop"
+  },
+  {
+    "id": 5,
+    "username": "tech_geek",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1000&auto=format&fit=crop",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=150&auto=format&fit=crop"
+  },
+  {
+    "id": 6,
+    "username": "urban_vibes",
+    "imageUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?q=80&w=1000&auto=format&fit=crop",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1514565131-fce0801e5785?q=80&w=150&auto=format&fit=crop"
+  },
+  {
+    "id": 7,
+    "username": "cozy_reads",
+    "imageUrl": "https://images.unsplash.com/photo-1512820790803-83ca734da794?q=80&w=1000&auto=format&fit=crop",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1512820790803-83ca734da794?q=80&w=150&auto=format&fit=crop"
+  },
+  {
+    "id": 8,
+    "username": "ocean_blue",
+    "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1000&auto=format&fit=crop",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=150&auto=format&fit=crop"
+  },
+  {
+    "id": 9,
+    "username": "mountain_high",
+    "imageUrl": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=1000&auto=format&fit=crop",
+    "thumbnailUrl": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=150&auto=format&fit=crop"
+  }
+]
